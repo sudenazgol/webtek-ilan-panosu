@@ -1,0 +1,148 @@
+:root {
+  --ton: 29; /* 029 -> 29 (sadece sayı) */
+  --ana: hsl(var(--ton) 60% 35%);
+  --ana-koyu: hsl(var(--ton) 65% 25%);
+  --ana-acik: hsl(var(--ton) 50% 95%);
+  --arka-plan: hsl(var(--ton) 25% 98%);
+  --kart-arka: #ffffff;
+  --metin: #222222;
+  --ikincil-metin: #555555;
+  --kenarlik: hsl(var(--ton) 25% 85%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family:
+    system-ui,
+    -apple-system,
+    sans-serif;
+  background-color: var(--arka-plan);
+  color: var(--metin);
+  line-height: 1.6;
+}
+
+header {
+  background-color: var(--ana);
+  color: #ffffff;
+  padding: 1.5rem 1rem;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0 0 0.75rem;
+  font-size: 1.6rem;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 0.3rem 0.75rem;
+  border-radius: 6px;
+}
+
+nav a:hover {
+  background-color: var(--ana-koyu);
+}
+
+main {
+  max-width: 1100px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  display: grid;
+  gap: 2.5rem;
+}
+
+h2 {
+  color: var(--ana);
+  border-bottom: 2px solid var(--kenarlik);
+  padding-bottom: 0.4rem;
+}
+
+/* Form tasarımı */
+form#basvuru {
+  background-color: var(--kart-arka);
+  border: 1px solid var(--kenarlik);
+  border-radius: 10px;
+  padding: 1.5rem;
+  max-width: 600px;
+  display: grid;
+  gap: 1rem;
+}
+
+form#basvuru div {
+  display: grid;
+  gap: 0.35rem;
+}
+
+form#basvuru label {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+form#basvuru input[type="text"],
+form#basvuru input[type="email"],
+form#basvuru input[type="tel"],
+form#basvuru input[type="url"],
+form#basvuru select {
+  padding: 0.6rem 0.75rem;
+  border: 1px solid var(--kenarlik);
+  border-radius: 6px;
+  font-size: 1rem;
+  font-family: inherit;
+}
+
+form#basvuru input:focus,
+form#basvuru select:focus {
+  outline: 2px solid var(--ana);
+  border-color: var(--ana);
+}
+
+/* Onay kutusu satırı yan yana dursun */
+form#basvuru div:has(input[type="checkbox"]) {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+form#basvuru div:has(input[type="checkbox"]) label {
+  font-weight: 400;
+}
+
+button {
+  background-color: var(--ana);
+  color: #ffffff;
+  border: none;
+  padding: 0.75rem 1.25rem;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: var(--ana-koyu);
+}
+
+#basvuru-ileti {
+  color: var(--ana-koyu);
+  font-weight: 600;
+}
+
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  color: var(--ikincil-metin);
+  border-top: 1px solid var(--kenarlik);
+  margin-top: 2rem;
+}
