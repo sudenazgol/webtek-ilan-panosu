@@ -69,6 +69,34 @@ h2 {
   padding-bottom: 0.4rem;
 }
 
+/* Süzgeç ve arama çubuğu */
+.filtreler {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.filtreler label {
+  font-weight: 600;
+}
+
+.filtreler select,
+.filtreler input[type="search"] {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--kenarlik);
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-family: inherit;
+  background-color: var(--kart-arka);
+}
+
+.filtreler input[type="search"] {
+  flex: 1;
+  min-width: 220px;
+}
+
 /* Duyarlı İlan Izgarası */
 #ilanlar {
   list-style: none;
@@ -139,7 +167,9 @@ form#basvuru select {
 }
 
 form#basvuru input:focus,
-form#basvuru select:focus {
+form#basvuru select:focus,
+.filtreler select:focus,
+.filtreler input[type="search"]:focus {
   outline: 2px solid var(--ana);
   border-color: var(--ana);
 }
