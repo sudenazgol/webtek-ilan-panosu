@@ -69,6 +69,42 @@ h2 {
   padding-bottom: 0.4rem;
 }
 
+/* Duyarlı İlan Izgarası */
+#ilanlar {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.25rem;
+}
+
+.kart {
+  background-color: var(--kart-arka);
+  border: 1px solid var(--kenarlik);
+  border-radius: 10px;
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.kart h3 {
+  margin: 0;
+  color: var(--ana);
+  font-size: 1.15rem;
+}
+
+.kart p {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.kart .basvur {
+  margin-top: auto;
+  align-self: flex-start;
+}
+
 /* Form tasarımı */
 form#basvuru {
   background-color: var(--kart-arka);
@@ -108,7 +144,6 @@ form#basvuru select:focus {
   border-color: var(--ana);
 }
 
-/* Onay kutusu satırı yan yana dursun */
 form#basvuru div:has(input[type="checkbox"]) {
   display: flex;
   align-items: center;
